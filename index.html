@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Rentboxs Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>Rentboxs — Chat Assistant</header>
+
+    <main id="chat"></main>
+
+    <form id="composer">
+      <input id="msg" placeholder="Type your message..." autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+
+    <div class="toolbar">
+      <button id="new-conv">New chat</button>
+      <button id="takeover">Toggle human takeover</button>
+      <span id="status"></span>
+    </div>
+  </div>
+
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
